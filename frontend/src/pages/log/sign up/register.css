@@ -1,0 +1,116 @@
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+/* ===== PAGE CONTAINER ===== */
+.signup-container {
+  min-height: 100vh;
+  background: #f5f6fa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Titles */
+.signup-container h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #222;
+}
+
+.signup-container h4 {
+  font-weight: 400;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+/* ===== FORM CARD ===== */
+.signup-content {
+  background: #fff;
+  padding: 2rem 2.5rem;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+  width: 100%;
+  max-width: 420px;
+  animation: fadeIn 0.3s ease;
+}
+
+/* ==== LABELS & INPUT WRAPPER ==== */
+.signup-content form div {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  margin-bottom: 1.3rem;
+}
+
+.signup-content label {
+  margin-bottom: 0.4rem;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+/* ==== INPUTS ==== */
+.signup-content input {
+  padding: 0.7rem 1rem;
+  border: 1.5px solid #dcdde1;
+  border-radius: 10px;
+  background: #fafafa;
+  transition: 0.25s border, 0.25s background;
+}
+
+.signup-content input:focus {
+  border: 1.5px solid #6c5ce7;
+  background: #fff;
+  outline: none;
+}
+
+/* ==== SUBMIT BUTTON ==== */
+.signup-content button {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.5rem;
+  background: #6c5ce7;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.25s ease;
+  font-weight: 500;
+}
+
+.signup-content button:hover {
+  background: #5a4cd3;
+  transform: translateY(-1px);
+}
+
+/* ==== LOGIN LINK ==== */
+.signup-content p {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.signup-content a {
+  color: #6c5ce7;
+  font-weight: 500;
+  text-decoration: none;
+  margin-left: 5px;
+}
+
+.signup-content a:hover {
+  text-decoration: underline;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}

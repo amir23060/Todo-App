@@ -1,0 +1,10 @@
+const express = require("express")
+const { createTask, getTasks, updateProgress, findTaskById, deleteTask, updateAll } = require("../controllers/task-controller")
+const task_router= express.Router()
+task_router.delete("/delete/:id",deleteTask)
+task_router.get("/:id", findTaskById)
+task_router.post("/", createTask)
+task_router.get("/gettasks/:id",getTasks)
+task_router.patch("/patch/:id",updateProgress)
+task_router.put("/put/:id",updateAll)
+module.exports=task_router
